@@ -1,0 +1,12 @@
+{
+  "appId": "com.elevn.app",
+  "appName": "ELEVN",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0B0C0E" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#0B0C0E", "showSpinner": false },
+    "StatusBar": { "backgroundColor": "#0B0C0E", "style": "DARK", "overlaysWebView": false },
+    "LocalNotifications": { "iconColor": "#C6FF00" },
+    "Keyboard": { "resize": "body" }
+  }
+}
